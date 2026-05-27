@@ -1,0 +1,9 @@
+interface:
+  display_name: "Emotional Interface Audit"
+  short_description: "Review UI through emotion and behavior"
+  brand_color: "#2563EB"
+  default_prompt: "Use $emotional-interface-audit to review this interface for emotional friction, trust, clarity, and user behavior."
+
+policy:
+  allow_implicit_invocation: true
+
