@@ -1,6 +1,6 @@
 # Agent Skills
 
-Portable AI agent skills by Louie Liet.
+Portable AI agent skills by Louieliet.
 
 ## Available Skills
 
