@@ -32,7 +32,7 @@ npx skills add louieliet/agent-skills --skill emotional-interface-audit --global
 Install it for specific agents:
 
 ```bash
-npx skills add louieliet/agent-skills --skill emotional-interface-audit --agent codex --agent claude-code --agent cursor --agent windsurf
+npx skills add louieliet/agent-skills --skill emotional-interface-audit --agent codex claude-code cursor windsurf
 ```
 
 After installation, restart your agent so it can pick up the new skill.
@@ -62,4 +62,3 @@ skills/
 ## License
 
 MIT
-
